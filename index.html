@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff4f7">
+  <meta name="description" content="Sha Bouquet — beautiful hand-crafted bouquets for every special moment. Order on WhatsApp.">
+  <title>Sha Bouquet | Flowers Speak Louder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <style>
+    :root{--wine:#9d174d;--rose:#e85d86;--pink:#fff0f4;--blush:#fbd5df;--ink:#42182b;--muted:#805b69;--gold:#bd8c55}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"DM Sans",sans-serif;background:#fffafb}
+    a{color:inherit;text-decoration:none}.top{background:var(--wine);color:white;text-align:center;padding:9px 16px;font-size:12px;letter-spacing:.04em}
+    header{background:#fffafb;position:sticky;top:0;z-index:5;box-shadow:0 3px 18px #681b3510}
+    .nav{max-width:1180px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-family:"Parisienne",cursive;font-size:39px;color:var(--wine);white-space:nowrap;line-height:1}.brand small{display:block;font:italic 11px "Playfair Display",serif;text-align:center;letter-spacing:.08em;color:var(--muted);margin-top:4px}
+    .links{display:flex;align-items:center;gap:27px;font-size:14px}.links a:hover{color:var(--rose)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:99px;background:var(--wine);color:white;padding:13px 22px;font-weight:700;cursor:pointer;box-shadow:0 8px 20px #9d174d24;transition:.2s}
+    .btn:hover{background:#74113a;transform:translateY(-2px)}.btn.light{background:white;color:var(--wine);border:1px solid #f3c4d2;box-shadow:none}
+    .hero{max-width:1180px;margin:0 auto;padding:44px 24px 54px;display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:38px}
+    .eyebrow{color:var(--rose);font-size:12px;text-transform:uppercase;letter-spacing:.2em;font-weight:700}
+    h1{font:500 clamp(48px,6vw,78px)/.98 "Parisienne",cursive;color:var(--wine);margin:14px 0}
+    .hero h2{font:600 clamp(25px,3vw,34px)/1.25 "Playfair Display",serif;margin:0 0 15px}
+    .hero p{color:var(--muted);font-size:16px;line-height:1.8;max-width:470px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .hero-img{height:480px;border-radius:48% 48% 18px 18px;overflow:hidden;position:relative;background:#f8dce5}
+    .hero-img img{width:100%;height:100%;object-fit:cover}.hero-img:after{content:"";position:absolute;inset:12px;border:1px solid #ffffffa6;border-radius:inherit;pointer-events:none}
+    .section{padding:62px 24px}.section.soft{background:var(--pink)}.wrap{max-width:1180px;margin:auto}
+    .section-head{text-align:center;margin-bottom:32px}.script{font:44px "Parisienne",cursive;color:var(--wine);margin:0}.section-head p{color:var(--muted);margin:7px 0 0}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.tile{background:white;border-radius:18px;overflow:hidden;box-shadow:0 8px 28px #8f315014;transition:.2s}.tile:hover{transform:translateY(-5px)}
+    .tile img{width:100%;height:220px;object-fit:cover;display:block}.tile-body{padding:17px;text-align:center}.tile h3{font:600 19px "Playfair Display",serif;margin:0 0 7px}.tile p{color:var(--muted);font-size:13px;margin:0 0 13px}
+    .mini{font-size:12px;color:var(--wine);font-weight:700}
+    .features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}.feature{padding:18px 12px}.feature .ico{font-size:28px}.feature h3{font:600 17px "Playfair Display",serif;margin:10px 0 5px}.feature p{font-size:13px;color:var(--muted);margin:0}
+    .story{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.story img{width:100%;height:370px;object-fit:cover;border-radius:20px}.story p{line-height:1.8;color:var(--muted)}
+    .cta{background:linear-gradient(120deg,#fbd5df,#fff4f7);text-align:center;padding:55px 20px}.cta h2{font:42px "Parisienne",cursive;color:var(--wine);margin:0 0 10px}.cta p{color:var(--muted);margin:0 0 22px}
+    footer{background:#55142f;color:#fff0f4;padding:34px 24px;text-align:center}.footbrand{font:38px "Parisienne",cursive}.footlinks{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;font-size:13px;margin:18px 0}.copyright{font-size:11px;opacity:.75}
+    .wa-float{position:fixed;right:20px;bottom:20px;z-index:8;border-radius:50px;background:#168b52;color:white;padding:14px 18px;font-weight:700;box-shadow:0 8px 24px #0002}
+    @media(max-width:850px){.links{display:none}.hero{grid-template-columns:1fr;padding-top:34px}.hero-img{height:390px;grid-row:1}.grid{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:repeat(2,1fr)}.story{grid-template-columns:1fr}.story img{height:300px}}
+    @media(max-width:480px){.nav{padding:14px 17px}.brand{font-size:33px}.nav>.btn{padding:10px 13px;font-size:12px}.hero{padding:24px 18px 40px;gap:20px}.hero-img{height:310px}.grid{gap:12px}.tile img{height:150px}.tile-body{padding:12px 8px}.tile h3{font-size:16px}.section{padding:45px 17px}.script{font-size:38px}.wa-float{right:12px;bottom:12px;font-size:13px}}
+  </style>
+</head>
+<body>
+  <div class="top">✿  FRESH FLOWERS • THOUGHTFUL BOUQUETS • MADE WITH LOVE  ✿</div>
+  <header><nav class="nav">
+    <a class="brand" href="#">Sha Bouquet<small>FLOWERS SPEAK LOUDER...</small></a>
+    <div class="links"><a href="#home">Home</a><a href="#collections">Collections</a><a href="#about">Our Story</a><a href="#contact">Contact</a></div>
+    <a class="btn" href="https://wa.me/919500914171?text=Hi%20Sha%20Bouquet!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">♡ Order on WhatsApp</a>
+  </nav></header>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow">A little beauty for every moment</div>
+        <h1>Sha Bouquet</h1>
+        <h2>Flowers speak louder than words.</h2>
+        <p>Make birthdays, anniversaries and everyday moments unforgettable with a beautiful bouquet, thoughtfully chosen and lovingly arranged.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/919500914171?text=Hi%20Sha%20Bouquet!%20Please%20share%20your%20bouquet%20collection." target="_blank" rel="noopener">Explore & Order&nbsp; →</a>
+          <a class="btn light" href="#collections">View Collections</a>
+        </div>
+      </div>
+      <div class="hero-img"><img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=1200&q=85" alt="Beautiful pink and red rose bouquet" onerror="this.src='https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=1200&q=85'"></div>
+    </section>
+
+    <section class="section soft" id="collections"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Made for your moments</div><h2 class="script">Our Collections</h2><p>Find a bouquet that says exactly what you feel.</p></div>
+      <div class="grid">
+        <article class="tile"><img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=800&q=85" alt="Red roses"><div class="tile-body"><h3>Rose Bouquets</h3><p>Classic romance, beautifully wrapped.</p><a class="mini" href="https://wa.me/919500914171?text=Hi%2C%20I%20am%20interested%20in%20Rose%20Bouquets." target="_blank">ASK FOR PRICE ↗</a></div></article>
+        <article class="tile"><img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=800&q=85" alt="Colourful flower bouquet"><div class="tile-body"><h3>Birthday Bouquets</h3><p>Bright blooms for a big smile.</p><a class="mini" href="https://wa.me/919500914171?text=Hi%2C%20I%20am%20interested%20in%20Birthday%20Bouquets." target="_blank">ASK FOR PRICE ↗</a></div></article>
+        <article class="tile"><img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=800&q=85" alt="Pink floral bouquet"><div class="tile-body"><h3>Anniversary Bouquets</h3><p>Celebrate love in full bloom.</p><a class="mini" href="https://wa.me/919500914171?text=Hi%2C%20I%20am%20interested%20in%20Anniversary%20Bouquets." target="_blank">ASK FOR PRICE ↗</a></div></article>
+        <article class="tile"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=800&q=85" alt="White wedding flowers"><div class="tile-body"><h3>Wedding Flowers</h3><p>Elegant details for your special day.</p><a class="mini" href="https://wa.me/919500914171?text=Hi%2C%20I%20am%20interested%20in%20Wedding%20Flowers." target="_blank">ASK FOR PRICE ↗</a></div></article>
+      </div>
+    </div></section>
+
+    <section class="section"><div class="wrap features">
+      <div class="feature"><div class="ico">🌷</div><h3>Thoughtful Designs</h3><p>Beautiful arrangements for every occasion.</p></div>
+      <div class="feature"><div class="ico">🎀</div><h3>Lovely Wrapping</h3><p>Finishing touches that make it special.</p></div>
+      <div class="feature"><div class="ico">💗</div><h3>Made with Care</h3><p>Every order handled with love.</p></div>
+      <div class="feature"><div class="ico">💬</div><h3>Easy WhatsApp Orders</h3><p>Message us to discuss your bouquet.</p></div>
+    </div></section>
+
+    <section class="section soft" id="about"><div class="wrap story">
+      <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=1100&q=85" alt="Soft pastel flowers">
+      <div><div class="eyebrow">A little about us</div><h2 class="script">Made to make you smile</h2><p>At Sha Bouquet, we believe flowers turn simple moments into beautiful memories. Whether you are saying “I love you”, “Happy Birthday” or simply “Thinking of you”, let a bouquet share the feeling.</p><p>Have a colour, flower or occasion in mind? Send us a message and let's create something lovely together.</p><a class="btn" href="https://wa.me/919500914171?text=Hi%20Sha%20Bouquet!%20I%20would%20like%20a%20custom%20bouquet." target="_blank">Request a Custom Bouquet</a></div>
+    </div></section>
+
+    <section class="cta" id="contact"><h2>Let flowers say it beautifully.</h2><p>Tell us the occasion and we'll help you choose a lovely bouquet.</p><a class="btn" href="https://wa.me/919500914171?text=Hi%20Sha%20Bouquet!%20I%20would%20like%20to%20place%20an%20order." target="_blank">♡ Chat with Sha Bouquet</a></section>
+  </main>
+  <footer><div class="footbrand">Sha Bouquet</div><div>Flowers Speak Louder...</div><div class="footlinks"><a href="#home">Home</a><a href="#collections">Collections</a><a href="#about">Our Story</a><a href="#contact">Contact</a></div><div class="copyright">© <span id="year"></span> Sha Bouquet. All rights reserved.</div></footer>
+  <a class="wa-float" href="https://wa.me/919500914171?text=Hi%20Sha%20Bouquet!" target="_blank" rel="noopener">☏ WhatsApp</a>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
